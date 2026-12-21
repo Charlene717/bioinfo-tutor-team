@@ -8,3 +8,7 @@ desktop.ini
 __pycache__/
 *.pyc
 .Rproj.user
+
+# ---- 本機專用（不公開） ----
+Code_Old_Version/
+*.Rproj
