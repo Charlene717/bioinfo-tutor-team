@@ -1,0 +1,12 @@
+{
+  "name": "bioinfo-tutor",
+  "description": "生物資訊家教團隊",
+  "owner": { "name": "Charlene" },
+  "plugins": [
+    {
+      "name": "bioinfo-tutor-team",
+      "source": "./plugins/bioinfo-tutor-team",
+      "description": "由多位 AI 成員合作的生物資訊家教團隊：教學組、六位領域專家與獨立的事實查核員。"
+    }
+  ]
+}
