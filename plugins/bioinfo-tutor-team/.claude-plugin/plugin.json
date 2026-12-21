@@ -1,0 +1,8 @@
+{
+  "name": "bioinfo-tutor-team",
+  "version": "2.0.0",
+  "description": "生物資訊家教團隊：總導師分派觀念講師、除錯教練、出題官、論文導讀員、路徑規劃師與生資基礎、基因體、scRNA-seq、空間轉錄組、多體學、單細胞基礎模型專家，並由事實查核員獨立審稿。",
+  "author": { "name": "Charlene" },
+  "license": "MIT",
+  "keywords": ["bioinformatics", "scRNA-seq", "spatial-transcriptomics", "multiomics", "education", "tutor"]
+}
